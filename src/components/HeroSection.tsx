@@ -42,7 +42,7 @@ export function HeroSection({ onOpenResume }: HeroSectionProps) {
           transition={{ duration: 0.45, delay: 0.08 }}
           className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#9e9e98]"
         >
-          <ScrambleText text="NST · RISHIIHOOD UNIVERSITY" />
+          <ScrambleText text="NST · RISHIHOOD UNIVERSITY" />
         </motion.div>
       </div>
 
