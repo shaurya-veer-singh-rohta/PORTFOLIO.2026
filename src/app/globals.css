@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --bg-dark: #0c0c0b;
+  --bg-dark-elevated: #141413;
+  --ink-light: #f4f4f0;
+  --ink-light-muted: #9e9e98;
+  --border-dark: rgba(244, 244, 240, 0.12);
+
+  --bg-light: #f4f4f0;
+  --bg-light-elevated: #eaeae4;
+  --ink-dark: #0c0c0b;
+  --ink-dark-muted: #5a5a55;
+  --border-light: rgba(12, 12, 11, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-dark);
+  color: var(--ink-light);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  overflow-x: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #f4f4f0;
+  color: #0c0c0b;
+}
+
+/* Subtle architectural grid inspired by wireframe studio stages */
+.bg-architectural-dark {
+  background-color: var(--bg-dark);
+  background-image:
+    linear-gradient(to right, rgba(244, 244, 240, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 244, 240, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-dot-light {
+  background-color: var(--bg-light);
+  background-image: radial-gradient(rgba(12, 12, 11, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.bg-dot-dark {
+  background-color: var(--bg-dark-elevated);
+  background-image: radial-gradient(rgba(244, 244, 240, 0.1) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
